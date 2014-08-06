@@ -1,0 +1,1 @@
+This page describes the coding standards („conventions“) that are developers supposed to follow while developing our server-side application. The PHP part is bit customized content of document [Nette Coding Standards](http://nette.org/en/coding-standard), while all other rules are only ours.
