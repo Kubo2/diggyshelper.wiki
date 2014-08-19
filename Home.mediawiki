@@ -1,0 +1,5 @@
+Vitajte na wiki pre vývojárov '''dh Forum software'''!
+
+Táto wiki pojednáva o interných faktoch a závislostiach projektu, konvenciách pre vývojárov a popisuje pracovný tok vývoja projektu. Pred samotným príspevkom do projektu odporúčame prečítať si minimálne [[Build Projektu na localhoste]] a [[Coding Standards]].
+
+Ďakujeme, že sa podieľate na vývoji projektu '''dh Forum'''!
