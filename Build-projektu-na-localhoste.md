@@ -88,9 +88,11 @@ Následne sa už projekt dokáže pripojiť k reálnej databáze, je treba dopln
 využitím pribaleného nástroja **liquibase**, čo je systém pre správu zmien databázovej 
 schémy.
 
+<blockquote>
 V adresári `liquibase/doc` je priložených niekoľko článkov ohľadom použitia tohto 
 nástroja, ktoré nie je na škodu si prečítať. (V prípade požiadavkov na doplnenie konkrétnejších 
 informácií priamo sem, mi prosím píšte na **kelerest123** at **gmail** dot **com**.)
+</blockquote>
 
 Jedným z parametrov, ktoré je treba špecifikovať tomuto nástroju, je XML súbor s aktuálnym 
 snímkom *štruktúry* databáze. Tento súbor je v koreňovom adresári repozitára a nazýva 
