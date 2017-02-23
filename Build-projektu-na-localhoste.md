@@ -36,7 +36,7 @@ balíček nesúci názov WampServer [(návod na inštaláciu)](http://jecas.cz/l
 IISkári možno ocenia návod na zavedenie [PHP pod IIS](http://zdrojak.cz/clanky/iis-7-pro-phpckare) 
 (starší článok, ale infomrácie v ňom by mali byť stále platné).
 
-<hr>
+---
 
 Poslednou vecou, čo treba urobiť po inštalácii, je nejakým spôsobom zaistiť, aby 
 bolo možné spúšťať dh-forum cez http://localhost/. To ide najjednoduchšie tak, 
@@ -88,11 +88,9 @@ Následne sa už projekt dokáže pripojiť k reálnej databáze, je treba dopln
 využitím pribaleného nástroja **liquibase**, čo je systém pre správu zmien databázovej 
 schémy.
 
-<blockquote>
-V adresári `liquibase/doc` je priložených niekoľko článkov ohľadom použitia tohto 
-nástroja, ktoré nie je na škodu si prečítať. (V prípade požiadavkov na doplnenie konkrétnejších 
-informácií priamo sem, mi prosím píšte na **kelerest123** at **gmail** dot **com**.)
-</blockquote>
+> V adresári `liquibase/doc` je priložených niekoľko článkov ohľadom použitia tohto 
+> nástroja, ktoré nie je na škodu si prečítať. (V prípade požiadavkov na doplnenie konkrétnejších 
+> informácií priamo sem, mi prosím píšte na **kelerest123** at **gmail** dot **com**.)
 
 Jedným z parametrov, ktoré je treba špecifikovať tomuto nástroju, je XML súbor s aktuálnym 
 snímkom *štruktúry* databáze. Tento súbor je v koreňovom adresári repozitára a nazýva 
