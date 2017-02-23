@@ -71,14 +71,13 @@ vyššie):
 
 ```php
 <?php
-
 return array(
 	'host' => 		'localhost',
 	'user' => 		'root',
 	'password' => 	NULL, // pre používateľa bez hesla
 	'name' => 		'dh-dev',
 );
-
+?>
 ```
 
 ## nástroj _liquibase_
