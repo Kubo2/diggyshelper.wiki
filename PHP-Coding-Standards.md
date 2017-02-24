@@ -7,9 +7,10 @@ Long term I am kinda aiming for the [Nette Coding Standards](http://nette.org/en
 
 Some general ideas:
 
+- tabs should be used for indentation
+- `TRUE`, `FALSE` and `NULL` always **uppercase**
 - round braces `(` `)`: no preceding spaces, no inner spaces
 - curly braces `{` `}`: opening always on the same line, closing on its own line; preceded by a space
-- `TRUE`, `FALSE` and `NULL` always **uppercase**
 - single quotes `'` preferred over double quotes `"` when not required for interpolation
 
 
