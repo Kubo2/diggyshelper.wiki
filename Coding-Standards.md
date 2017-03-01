@@ -1,6 +1,6 @@
 Táto stránka je rozcestníkom medzi niekoľkými stránkami, popisujúcimi zo _štylistického hľadiska preferovaný_ spôsob písania kódu pre projekt Diggy's Helper. V angličtine sa tieto pravidlá súhrnne označujú ako „coding standards“ alebo kódovací štandard.
 
-V praxi pred premietnutím zmien kódu do git commitu, sa je potrebné uistiť, či daný kód súhlasí s príslušným popisom preferovanej štylistiky písania v jazyku, v akom je tento kód. Uvedený popis je možné nájsť na jednej z nasledujúcich stránok. Ak kód zo štylistického hľadiska nevyhovuje, je potrebné ho pred git commitom patrične upraviť.
+V praxi sa tieto štandardy aplikujú pred premietnutím zmien kódu do git commitu, preto je vždy potrebné uistiť sa, že daný kód súhlasí s príslušným popisom preferovanej štylistiky písania pre daný jazyk, v ktorom je tento kód napísaný. Uvedený popis je možné nájsť na jednej z nasledujúcich stránok. Ak kód zo štylistického hľadiska nevyhovuje, je potrebné ho pred git commitom _patrične upraviť_.
 
 # Štandardy v slovenčine
 

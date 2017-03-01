@@ -1,6 +1,8 @@
-This is a stylistic guide to write a nice dh Forum backend code in PHP. It presents some uniform coding standards, to which all of the _new_ PHP code should conform.
+This is a stylistic guide on how to write a nice **dh Forum** backend PHP code. It demonstrates some basic coding standards, to which all of the _new_ PHP code should conform.
 
-Long term I am kinda aiming for the [Nette Coding Standards](http://nette.org/en/coding-standard) (with some customizations), but for now we are pretty far from there.
+<!-- Kubo2 -->
+In long term I am kinda aiming for the [Nette Coding Standards](http://nette.org/en/coding-standard) (with some customizations), but for now we are pretty far from there.
+<!-- /Kubo2 -->
 
 
 # General
