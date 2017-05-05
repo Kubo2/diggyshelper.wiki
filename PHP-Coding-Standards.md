@@ -9,16 +9,20 @@ In long term I am kinda aiming for the [Nette Coding Standards](http://nette.org
 
 Some general ideas:
 
-- tabs should be used for indentation
+- tabs should be used for indentation, `\n` for newlines
 - `TRUE`, `FALSE` and `NULL` always **uppercase**
 - round braces `(` `)`: no preceding spaces, no inner spaces
 - curly braces `{` `}`: opening always on the same line, closing on its own line; preceded by a space
 - single quotes `'` preferred over double quotes `"` when not required for interpolation
 
+<!-- to mention:
+	- newline is \n, blankline is \n\n
+	- everything in UTF-8?
+-->
 
 # Functions
 
-How to write down functions? Well, let's look at this example:
+How to write down functions? Well, let's take a look at this example:
 
 ```php
 /**
@@ -50,10 +54,9 @@ There should be **two blank lines** between every two function definitions, but 
 
 <!-- keep at the end -->
 
-How to start a new PHP file? Probably not an often task in this project, but one certainly may encounter it.
+How to start a new PHP file? Probably not an often task in this project, but one may certainly encounter it.
 
-New PHP files should be given any ASCII-valid name and the file extension `.php`. They should also be saved in _UTF-8_ (without BOM)
-and use **UNIX-like line endings**. By basic content structure, they should look like this:
+New PHP files should be given an ASCII-compatible filename and the `.php` file extension, and should be saved as _UTF-8 without BOM_.  By basic content structure, they should look like this:
 
 ```php
 <?php
@@ -66,10 +69,14 @@ and use **UNIX-like line endings**. By basic content structure, they should look
 // the main contents
 
 ```
+<!-- ` ?> ` -->
 
-The first five characters of the file should be the PHP start tag `<?php`, always followed by a newline. Then `require` lines can be placed preceded and followed by a blank line, and the main comment of the file should follow, if no preceding `require` lines preceded by a blank line, describing the purpose of the file. Then, two blank lines should follow leading to the main contents of the file. There can be any mixture of PHP and other code in the file, using start, end and quick ouput PHP tags.
+1. the first five characters should be the PHP starttag `<?php`, followed by a blankline,
+2. `require` statements follow, followed by a blankline,
+3. the `/** main comment */` with an appropriate description of the purpose of the file should follow, followed by _two_ blanklines,
+4. the effective code follows (using spaghetti is allowed),
+5. the file should be terminated with a final newline character.
 
-Always, a PHP file must end with a trailing blank line.
 
 ## `include`ing/`require`ing
 
