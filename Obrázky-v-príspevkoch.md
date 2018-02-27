@@ -1,0 +1,11 @@
+Obrázky je možné do príspevkov vkladať pomocou BB kódu `[img]` nasledovne:
+
+```bb
+Nasleduje obrázok: [img]http://url-obrazku[/img]
+```
+
+Tento BB kód vygeneruje klikací náhľad obrázku v príspevku hneď po texte _Nasleduje obrázok_.
+URL adresy by mali byť funkčné, inak bude náhľad obrázku rozbitý. Povolené sú iba obrázkové
+adresy začínajúce `http:` alebo `https:`.
+
+[Späť na Diggy's Helper](https://diggyshelper.net)
