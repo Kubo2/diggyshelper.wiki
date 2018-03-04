@@ -8,4 +8,7 @@ Tento BB kód vygeneruje klikací náhľad obrázku v príspevku hneď po texte 
 URL adresy by mali byť funkčné, inak bude náhľad obrázku rozbitý. Povolené sú iba obrázkové
 adresy začínajúce na `http:` alebo `https:`.
 
+Na získanie adresy obrázka je treba ho nahrať na nejaký tzv. _obrázkový hosting_.
+Odporúčame napríklad [img.djpw.cz](http://img.djpw.cz) alebo [imgur](https://imgur.com).
+
 [Späť na Diggy's Helper](https://diggyshelper.net)
