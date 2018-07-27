@@ -115,6 +115,21 @@ require __DIR__ . '/../web/page.php'; // a page of the testsite
 Additional sections like --GET--, --POST-- or --COOKIE-- for populating GET, POST and COOKIE data may be utilized as described
 in the official detailed description of .phpt tests' layout. When working with sessions, you need to clean up after yourself at the end
 of the test's --FILE-- section — either restore the original session contents if you are using one of the web-tests/session files,
-or use `session_destroy()` delete any session storage files created. If a script tested is expected to produce specific HTTP header
-output, you can check for it using the --EXPECTHEADERS-- section; for sending custom headers in $_SERVER, you must use
-the --ENV-- section.
+or use `session_destroy()` delete any session storage files created.
+
+If a script tested is expected to produce specific HTTP header output, you can check for it using the --EXPECTHEADERS-- section.
+For sending custom request headers, you must use a workaround setting the HTTP_ environment variables for the CGI executable:
+
+```
+--ENV--
+return <<<HEADERS
+HTTP_ACCEPT=application/json
+HTTP_USER_AGENT=Samsung Mobile Browser
+HEADERS;
+--EXPECTHEADERS--
+HTTP/2.0 200 OK
+Content-Type: application/json
+Vary: User-Agent
+```
+
+The --EXPECTHEADERS-- section is vital to force the use of the CGI executable if no other --GET--, --POST--, etc. are present.
