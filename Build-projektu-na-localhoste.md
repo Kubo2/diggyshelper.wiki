@@ -1,4 +1,6 @@
 
+_Táto stránka je aktuálne **zastaralá** a potrebuje aktualizáciu, aby opäť zodpovedala realite._
+
 Prvým krokom pri vývoji nejakého projektu je príprava jeho prostredia u seba 
 na lokálnom počítači. Toto zahŕňa samotný repozitár (adresár) projektu plus 
 jeho závislosti (kód či nástroje tretích strán, používané pri vývoji/prevázdke).

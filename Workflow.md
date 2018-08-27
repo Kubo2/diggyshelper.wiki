@@ -1,3 +1,6 @@
+
+_Táto stránka je aktuálne **zastaralá** a potrebuje aktualizáciu, aby opäť zodpovedala realite._
+
 [Git repozitár projektu **dh Forum**][2] využíva nižšie popísaný postup pri vydávaní nových verzií, interne nazvaný _(version) release cycle_.
 S vydaním každej verzie sa spájajú dva kroky:
 

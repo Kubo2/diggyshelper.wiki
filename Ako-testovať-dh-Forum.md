@@ -1,3 +1,6 @@
+
+_The content of this page is **stale** and needs to be updated to conform with reality._
+
 # Prerequisites
 
 To test the software of dh Forum, you will need the following:

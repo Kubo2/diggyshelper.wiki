@@ -1,3 +1,6 @@
+
+_Táto stránka je **neúplná**. Chýbajú napríklad pravidlá pre zápis menných priestorov, tried, podmienok, cyklov a ďalšie._
+
 This is a stylistic guide on how to write a nice **dh Forum** backend PHP code. It demonstrates some basic coding standards, to which all of the _new_ PHP code should conform.
 
 <!-- Kubo2 -->

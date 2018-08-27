@@ -1,3 +1,6 @@
+
+_Táto stránka je neúplná._
+
 Táto stránka popisuje, ako by mal CSS kód písaný pre **dh Forum** vyzerať zo štylistického hľadiska.
 
 Konvencie v bodoch:
